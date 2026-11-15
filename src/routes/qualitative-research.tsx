@@ -32,6 +32,7 @@ function QualitativeResearch() {
       <PageHeader
         kicker="Qualitative Research"
         title="Reviving Growth for a HoReCa F&B Solutions Company"
+        titleClassName="mt-4 max-w-4xl text-[1.2rem] leading-[1.12] font-normal sm:mt-5 sm:text-xl md:text-2xl lg:text-[2rem]"
         image={qualImage}
         imageAlt="Professional kitchen team in a hospitality environment"
       />

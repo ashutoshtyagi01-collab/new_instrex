@@ -28,6 +28,7 @@ function BrandStrategy() {
       <PageHeader
         kicker="Brand Strategy"
         title="Building a Premium Brand Identity for a Natural Cosmetics Brand"
+        titleClassName="mt-4 max-w-none text-[clamp(0.65rem,3.6vw,1.8rem)] leading-[1.12] font-normal whitespace-nowrap sm:mt-5"
         image={brandImage}
         imageAlt="Premium natural cosmetics product still life"
       />

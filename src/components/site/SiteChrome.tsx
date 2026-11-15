@@ -69,7 +69,7 @@ function Wordmark() {
         alt="Instrex — Insights I Strategy I Execution"
         width={957}
         height={349}
-        className="h-7 w-auto max-w-full transition-transform duration-500 group-hover:scale-[1.02] sm:h-8 md:h-10"
+        className="h-8 w-auto max-w-full transition-transform duration-500 group-hover:scale-[1.02] sm:h-9 md:h-11"
       />
     </Link>
   );

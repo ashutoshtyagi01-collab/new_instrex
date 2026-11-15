@@ -95,21 +95,7 @@ function Connect() {
 
       <Section className="!py-14 md:!py-16">
         <div className="mx-auto w-full max-w-6xl">
-          <Reveal className="relative grid items-start gap-10 border-b border-hairline pb-12 md:grid-cols-12 md:gap-16 md:pb-14">
-            <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent" />
-            <div className="space-y-5 pl-5 md:col-span-7 md:pl-7">
-              <p className="kicker">Overview</p>
-              <p className="prose-body">
-                Tell us about your market, growth challenge, or next decision. We’ll respond with
-                the right next step — whether that’s research, strategy, or execution support.
-              </p>
-              <p className="prose-body">
-                Prefer to reach us directly? Use the contact details alongside the form.
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="pt-10 md:pt-12">
+          <div>
             <Reveal>
               <SectionRule>Get in touch</SectionRule>
             </Reveal>

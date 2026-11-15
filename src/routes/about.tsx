@@ -133,7 +133,7 @@ function About() {
                   consulting.
                 </p>
                 <p className="prose-body">
-                  He holds an MBA from IIM Kozhikode and a B.Tech from Delhi University, giving him
+                  He holds an MBA from IIM Kozhikode and a B.Tech in Mechanical Engineering, giving him
                   both the managerial and technical grounding the work needs.
                 </p>
                 <p className="prose-body">

@@ -139,13 +139,21 @@ function Hero() {
                 Connect with us
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
-              <Link
-                to="/services"
+              <button
+                type="button"
+                onClick={() => {
+                  const target = document.getElementById("services");
+                  if (target) {
+                    target.scrollIntoView({ behavior: "smooth", block: "start" });
+                    return;
+                  }
+                  window.location.href = "/";
+                }}
                 className="group inline-flex h-[51px] items-center justify-center gap-4 border border-ink-foreground/30 bg-transparent px-8 font-sans text-[0.8rem] font-medium tracking-[0.2em] text-ink-foreground uppercase transition-colors hover:border-gold hover:text-gold sm:min-w-[252px]"
               >
                 Explore services
                 <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-              </Link>
+              </button>
             </Reveal>
           </div>
 
@@ -184,26 +192,19 @@ function Home() {
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="h-px w-6 bg-gold" />
-                  <p className="kicker">Overview</p>
+                  <p className="kicker">Why Instrex</p>
                 </div>
-                <h2 className="whitespace-nowrap text-[clamp(0.82rem,2.4vw,1.8rem)] leading-tight font-normal text-foreground">
-                  Research and Growth Plans, Built Together.
-                </h2>
                 <div>
                   <p className="prose-body max-w-xl">
-                    At Instrex, we provide end-to-end solutions, from uncovering deep market insights and shaping growth strategies to turning them into real, measurable outcomes.
+                    At Instrex, we help businesses make better decisions by combining rigorous research, practical strategy, and hands-on execution.
                   </p>
 
                   <p className="prose-body mt-3 max-w-xl">
-                    Most consulting firms treat research and strategy as separate services. We don't. Every recommendation we make is grounded in what we've actually found in the market, and every research project we run is designed with a business decision in mind.
+                    Most consulting firms stop at recommendations. We stay involved in the work that follows, translating findings into focused plans, implementations, and growth pathways that are built for real-world outcomes.
                   </p>
 
                   <p className="prose-body mt-3 max-w-xl">
-                    We stay involved through execution too. A strategy is only useful if it leaves the slide deck, so we work alongside our clients to make sure it does.
-                  </p>
-
-                  <p className="prose-body mt-3 max-w-xl">
-                    Our team has led businesses and built new ventures across industries. That experience shapes how we advise: practical, specific, and grounded in what actually moves a business forward.
+                    Our approach is grounded in first-hand business experience, deep market understanding, and a bias for action. That is why founders, teams, and leadership groups trust us to bridge the gap between insight and impact.
                   </p>
                 </div>
               </div>
@@ -229,6 +230,7 @@ function Home() {
       </Section>
 
       <ServiceCatalog
+        id="services"
         intro={null}
         offeringsLabel="Services"
         columns={3}
@@ -237,10 +239,10 @@ function Home() {
       >
         <Reveal className="flex h-full flex-col border border-hairline bg-background/40 p-5 sm:p-6 md:p-7 dark:bg-card/40">
           <div className="mb-5">
-            <p className="font-display text-[1.3rem] leading-snug font-normal text-gold sm:text-[1.4rem]">
+            <p className="font-display text-[1.5rem] leading-snug font-normal text-gold sm:text-[1.65rem]">
               Insights
             </p>
-            <h2 className="font-display text-[1.3rem] leading-snug font-normal text-foreground sm:text-[1.4rem]">
+            <h2 className="font-display text-[1.1rem] leading-snug font-normal text-foreground sm:text-[1.2rem]">
               Market Research and Analysis
             </h2>
           </div>
@@ -257,15 +259,22 @@ function Home() {
               Qualitative Research | Quantitative Research | AI Tools-Based Research | Secondary
               Research
             </p>
+            <Link
+              to="/market-research"
+              className="group mt-5 inline-flex items-center gap-2 font-sans text-xs font-semibold tracking-[0.16em] text-foreground uppercase transition-colors hover:text-gold"
+            >
+              Know more
+              <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+            </Link>
           </div>
         </Reveal>
 
         <Reveal className="flex h-full flex-col border border-hairline bg-background/40 p-5 sm:p-6 md:p-7 dark:bg-card/40">
           <div className="mb-5">
-            <p className="font-display text-[1.3rem] leading-snug font-normal text-gold sm:text-[1.4rem]">
+            <p className="font-display text-[1.5rem] leading-snug font-normal text-gold sm:text-[1.65rem]">
               Strategy
             </p>
-            <h2 className="font-display text-[1.3rem] leading-snug font-normal text-foreground sm:text-[1.4rem]">
+            <h2 className="font-display text-[1.1rem] leading-snug font-normal text-foreground sm:text-[1.2rem]">
               Business Growth Blueprint
             </h2>
           </div>
@@ -282,15 +291,22 @@ function Home() {
             <li>Mid-term and long-term financial planning</li>
             <li>Market and financial feasibility for new ventures</li>
           </ul>
+          <Link
+            to="/business-strategy"
+            className="group mt-auto inline-flex items-center gap-2 pt-6 font-sans text-xs font-semibold tracking-[0.16em] text-foreground uppercase transition-colors hover:text-gold"
+          >
+            Know more
+            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+          </Link>
         </Reveal>
 
         <Reveal className="flex h-full flex-col border border-hairline bg-background/40 p-5 sm:p-6 md:p-7 dark:bg-card/40">
           <div className="mb-5">
-            <p className="font-display text-[1.3rem] leading-snug font-normal text-gold sm:text-[1.4rem]">
+            <p className="font-display text-[1.5rem] leading-snug font-normal text-gold sm:text-[1.65rem]">
               Execution
             </p>
-            <h2 className="font-display text-[1.3rem] leading-snug font-normal text-foreground sm:text-[1.4rem]">
-              Strategy Implementation, Facilitation &amp; Funding Support
+            <h2 className="font-display text-[1.1rem] leading-snug font-normal text-foreground sm:text-[1.2rem]">
+              Implementation and Funding
             </h2>
           </div>
           <div className="prose-body space-y-2">
@@ -308,6 +324,13 @@ function Home() {
               <li>Facilitating funding through our trusted investor network</li>
             </ul>
           </div>
+          <Link
+            to="/strategy-execution"
+            className="group mt-auto inline-flex items-center gap-2 pt-6 font-sans text-xs font-semibold tracking-[0.16em] text-foreground uppercase transition-colors hover:text-gold"
+          >
+            Know more
+            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+          </Link>
         </Reveal>
       </ServiceCatalog>
 
@@ -316,7 +339,7 @@ function Home() {
           <Reveal className="space-y-5">
             <div className="space-y-5">
               <p className="kicker">Industries</p>
-              <h2 className="font-display text-[2rem] leading-tight font-normal text-foreground sm:text-3xl md:text-[2.6rem]">
+              <h2 className="font-display text-[1.65rem] leading-tight font-normal text-foreground sm:text-2xl md:text-[2.1rem]">
                 Industries We Serve
               </h2>
               <p className="prose-body">
@@ -360,10 +383,10 @@ function Home() {
       <Section className="!py-12 sm:!py-14 md:!py-16" tone="ink">
         <div className="mx-auto w-full max-w-6xl">
           <Reveal>
-            <SectionRule>Selected clients</SectionRule>
+            <SectionRule>SELECT CLIENTS</SectionRule>
           </Reveal>
           <Reveal delay={0.08}>
-            <h2 className="max-w-2xl text-[2rem] leading-tight font-normal text-ink-foreground sm:text-3xl md:text-[2.6rem]">
+            <h2 className="max-w-2xl text-[1.65rem] leading-tight font-normal text-ink-foreground sm:text-2xl md:text-[2.1rem]">
               Brands We’ve Worked With
             </h2>
             <div className="mt-5 h-px w-16 bg-gold sm:mt-6 sm:w-24" />

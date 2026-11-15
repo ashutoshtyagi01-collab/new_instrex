@@ -105,6 +105,7 @@ export function ServiceCatalog({
   children,
   showOverviewKicker = true,
   sectionClassName,
+  id,
 }: {
   intro: ReactNode;
   meta?: ReactNode;
@@ -115,9 +116,10 @@ export function ServiceCatalog({
   children: ReactNode;
   showOverviewKicker?: boolean;
   sectionClassName?: string;
+  id?: string;
 }) {
   return (
-    <Section className={sectionClassName ?? "!py-12 sm:!py-14 md:!py-16"}>
+    <Section id={id} className={sectionClassName ?? "!py-12 sm:!py-14 md:!py-16"}>
       <div className="mx-auto w-full max-w-6xl">
         {intro ? (
         <Reveal className="relative grid items-start gap-8 border-b border-hairline pb-10 sm:gap-10 sm:pb-12 md:grid-cols-12 md:gap-16 md:pb-14">
@@ -214,11 +216,15 @@ export function SectionRule({ children }: { children: ReactNode }) {
 export function PageHeader({
   kicker,
   title,
+  subtitle,
+  titleClassName,
   image,
   imageAlt,
 }: {
   kicker?: string;
   title: string;
+  subtitle?: string;
+  titleClassName?: string;
   image: string;
   imageAlt: string;
 }) {
@@ -238,9 +244,19 @@ export function PageHeader({
       <div className="mx-auto flex min-h-[38vh] w-full max-w-6xl flex-col justify-end px-4 pt-28 pb-10 sm:min-h-[42vh] sm:px-6 sm:pt-36 sm:pb-14 md:min-h-[46vh] md:pb-16">
         <Reveal>
           {kicker ? <p className="kicker">{kicker}</p> : null}
-          <h1 className="mt-4 max-w-4xl text-[1.85rem] leading-[1.12] font-normal sm:mt-5 sm:text-4xl md:text-5xl lg:text-[3.5rem]">
+          <h1
+            className={
+              titleClassName ??
+              "mt-4 max-w-4xl text-[1.4rem] leading-[1.12] font-normal sm:mt-5 sm:text-2xl md:text-3xl lg:text-[2.5rem]"
+            }
+          >
             {title}
           </h1>
+          {subtitle ? (
+            <p className="mt-2 max-w-4xl font-display text-base leading-snug text-ink-foreground/85 sm:mt-3 sm:text-lg md:text-xl">
+              {subtitle}
+            </p>
+          ) : null}
           <div className="mt-6 h-px w-16 bg-gold sm:mt-8 sm:w-24" />
         </Reveal>
       </div>

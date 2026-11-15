@@ -32,6 +32,7 @@ function QuantitativeResearch() {
       <PageHeader
         kicker="Quantitative Research"
         title="Validating a Subscription Model for Senior Care"
+        titleClassName="mt-4 max-w-4xl text-[1.2rem] leading-[1.12] font-normal sm:mt-5 sm:text-xl md:text-2xl lg:text-[2rem]"
         image={quantImage}
         imageAlt="Indian senior citizens receiving in-home care services"
       />

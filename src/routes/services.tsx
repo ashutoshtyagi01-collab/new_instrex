@@ -102,7 +102,7 @@ function Services() {
         eyebrow="Execution"
         title={
           <span className="block whitespace-nowrap text-[clamp(0.68rem,2.8vw,1.3rem)]">
-            Strategy Implementation, Facilitation &amp; Funding Support
+            Implementation and Funding
           </span>
         }
         image={executionArt}
