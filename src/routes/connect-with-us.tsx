@@ -144,16 +144,11 @@ function Connect() {
                 className="relative border border-hairline bg-background/40 p-6 md:p-8 dark:bg-card/40"
               >
                 <div className="absolute top-0 left-0 h-full w-[2px] bg-gold" />
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <p className="kicker">Enquiry</p>
-                    <h2 className="mt-3 text-[1.45rem] leading-snug font-normal md:text-[1.65rem]">
-                      Submit your enquiry below
-                    </h2>
-                  </div>
-                  <span className="font-display text-3xl leading-none text-gold/40 md:text-4xl">
-                    01
-                  </span>
+                <div>
+                  <p className="kicker">Enquiry</p>
+                  <h2 className="mt-3 text-[1.45rem] leading-snug font-normal md:text-[1.65rem]">
+                    Submit your enquiry below
+                  </h2>
                 </div>
 
                 <form
