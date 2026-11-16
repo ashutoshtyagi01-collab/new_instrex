@@ -29,8 +29,7 @@ function About() {
   return (
     <>
       <PageHeader
-        kicker="About"
-        title="Our Approach"
+        title="About Instrex"
         image={approachImage}
         imageAlt="Executive reviewing business data visualisations"
       />
@@ -40,7 +39,7 @@ function About() {
           <Reveal className="relative grid items-center gap-8 sm:gap-10 md:grid-cols-12 md:gap-16">
             <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent" />
             <div className="space-y-4 pl-4 sm:space-y-5 sm:pl-5 md:col-span-7 md:pl-7">
-              <p className="kicker">Overview</p>
+              <p className="kicker">Our Approach</p>
               <p className="prose-body">
                 Over the years, we&apos;ve worked with both established enterprises and agile
                 start-ups across industries in India, from FMCG and fashion to engineering and

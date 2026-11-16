@@ -27,8 +27,7 @@ function BusinessStrategy() {
   return (
     <>
       <PageHeader
-        title="Strategy"
-        subtitle="Business Strategy"
+        title="Business Strategy"
         image={strategyArt}
         imageAlt="Business growth blueprint and strategic planning"
       />

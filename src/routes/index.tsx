@@ -185,15 +185,14 @@ function Home() {
 
       <Section className="!py-6 sm:!py-8 md:!py-10">
         <div className="mx-auto w-full max-w-6xl">
-          <Reveal className="relative grid items-center gap-6 md:grid-cols-12">
+          <Reveal className="relative grid items-start gap-6 md:grid-cols-12">
             <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent md:h-[calc(100%-0.5rem)]" />
 
             <div className="md:col-span-7 pl-3 sm:pl-4">
               <div className="space-y-4">
-                <div className="flex items-center gap-3">
-                  <span className="h-px w-6 bg-gold" />
-                  <p className="kicker">Why Instrex</p>
-                </div>
+                <h2 className="font-display text-[1.65rem] leading-tight font-normal text-foreground sm:text-2xl md:text-[2.1rem]">
+                  Why Instrex
+                </h2>
                 <div>
                   <p className="prose-body max-w-xl">
                     At Instrex, we help businesses make better decisions by combining rigorous research, practical strategy, and hands-on execution.

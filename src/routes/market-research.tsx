@@ -27,8 +27,7 @@ function MarketResearch() {
   return (
     <>
       <PageHeader
-        title="Insights"
-        subtitle="Market Research And Analysis"
+        title="Market Research And Analysis"
         image={insightsArt}
         imageAlt="Market research revealing growth opportunities across channels"
       />

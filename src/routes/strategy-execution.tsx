@@ -27,8 +27,7 @@ function StrategyExecution() {
   return (
     <>
       <PageHeader
-        title="Execution"
-        subtitle="Strategy Execution"
+        title="Strategy Execution"
         image={executionArt}
         imageAlt="Strategy implementation with specialist partners"
       />
